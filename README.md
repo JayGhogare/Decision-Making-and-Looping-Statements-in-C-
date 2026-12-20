@@ -1,4 +1,4 @@
-# Decision-Making-and-Looping-Statements-in-C-
+# Decision-Making-and-Looping-Statements-in-C++
 It demonstrates all five learning objectives in one program: 
 1. Decision-making: if, if-else, nested if-else.
 2. Loops: for, while, do-while.
